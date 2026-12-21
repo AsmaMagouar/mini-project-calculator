@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Project : Calculator</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white text-gray-900 px-3 py-6 md:py-10">
+  <main class="max-w-xl md:max-w-2xl mx-auto">
+    <h1 class="text-2xl md:text-4xl font-bold mb-2 text-orange-600">Calculateur de prix</h1>
+    <p class="text-gray-500 mb-8">Choisissez un produit et saisissez la quantité.</p>
+
+    <div class="bg-orange-50 border border-orange-600 rounded-xl p-4 md:p-7">
+      <label class="block font-bold mb-2" for="produit">Nom du produit</label>
+      <select class="block w-full mb-6 rounded-lg bg-orange-600 text-white placeholder-orange-900 px-3 py-2 focus:outline-2 focus:outline-offset-2 focus:outline-orange-800" id="produit">
+        <option value="">Produit</option>
+        <option value="ipad">iPad</option>
+        <option value="laptop">Laptop</option>
+        <option value="iphone">iPhone</option>
+        <option value="galaxy">Galaxy S26</option>
+      </select>
+
+      <label class="block font-bold mb-2" for="prix">Prix unitaire (DH)</label>
+      <input class="block w-full mb-6 rounded-lg bg-orange-600 text-white placeholder-orange-100 px-3 py-2 focus:outline-2 focus:outline-offset-2 focus:outline-orange-800" type="text" id="prix" placeholder="Automatique" readonly>
+
+      <label class="block font-bold mb-2" for="quantite">Quantité</label>
+      <input class="block w-full mb-6 rounded-lg bg-orange-600 text-white placeholder-orange-100 px-3 py-2 focus:outline-2 focus:outline-offset-2 focus:outline-orange-800" type="number" id="quantite" min="1" step="1">
+
+      <button class="block w-full md:w-3/5 mx-auto rounded-lg bg-orange-600 hover:bg-orange-700 text-white py-3 cursor-pointer" type="button" id="calculer">Calculer</button>
+      <p class="text-center text-2xl font-bold mt-5" id="resultat" aria-live="polite"></p>
+    </div>
+  </main>
+</body>
+</html>
